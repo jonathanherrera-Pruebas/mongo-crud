@@ -1,47 +1,36 @@
-# Mongo CRUD
+# Mongo CRUD con Node.js y MongoDB Atlas
 
-Proyecto CRUD utilizando Node.js y MongoDB Atlas.
-
-## Tecnologías utilizadas
-
+## Tecnologías
 - Node.js
 - MongoDB Atlas
 - MongoDB Driver
 - dotenv
+- Git y GitHub
 
-## Instalación
+## Operaciones implementadas
 
-```bash
-npm install
-```
-
-## Ejecutar operaciones
-
-### Create
-
+### Crear documento
 ```bash
 node create.js
 ```
 
-### Read
-
+### Leer documentos
 ```bash
 node read.js
 ```
 
-### Update
-
+### Actualizar documento
 ```bash
 node update.js
 ```
 
-### Delete
-
+### Eliminar documento
 ```bash
 node delete.js
 ```
 
 ## Base de datos
+- Pruebas
 
-- Base de datos: Pruebas
-- Colección: Usuarios
+## Colección
+- Usuarios
