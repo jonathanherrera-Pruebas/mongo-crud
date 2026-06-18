@@ -1,7 +1,8 @@
+require("dotenv").config();
+
 const { MongoClient } = require("mongodb");
 
-const uri =
-"mongodb+srv://jonathanherrera_db_user:hNPEHmAREY6vHHVt@cluster0.l3oncuk.mongodb.net/?retryWrites=true&w=majority";
+const uri = process.env.MONGODB_URI;
 
 const client = new MongoClient(uri);
 
@@ -14,11 +15,11 @@ async function main() {
 
     const usuarios = await coleccion.find().toArray();
 
-    console.log("Usuarios:");
+    console.log("📋 Usuarios:");
     console.log(usuarios);
 
   } catch (error) {
-    console.error(error);
+    console.error("❌ Error:", error);
   } finally {
     await client.close();
   }

@@ -2,11 +2,12 @@
 
 Proyecto CRUD utilizando Node.js y MongoDB Atlas.
 
-## Tecnologías
+## Tecnologías utilizadas
 
 - Node.js
 - MongoDB Atlas
 - MongoDB Driver
+- dotenv
 
 ## Instalación
 
